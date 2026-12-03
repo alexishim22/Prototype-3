@@ -314,4 +314,6 @@
 /define:UNITY_STANDALONE
 /define:UNITY_STANDALONE_OSX
 /define:UNITY_TEAM_LICENSE
+"Assets/Scripts/MoveLeft.cs"
 "Assets/Scripts/PlayerController.cs"
+"Assets/Scripts/SpawnManager.cs"
