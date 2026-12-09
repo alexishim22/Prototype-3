@@ -291,7 +291,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   jumpForce: 10
-  gravityModifier: 1
+  gravityModifier: 2.5
   isOnGround: 1
   gameOver: 0
 --- !u!65 &347267177
@@ -667,23 +667,6 @@ Transform:
   m_Father: {fileID: 0}
   m_RootOrder: 2
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!1 &7287676175747199811 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 33799821797313673, guid: 90c7a7f3eba88453d8bc828b8a687e24, type: 3}
-  m_PrefabInstance: {fileID: 7303451136454721482}
-  m_PrefabAsset: {fileID: 0}
---- !u!114 &7287676175747199812
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 7287676175747199811}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 342eb75937f084c7f816156462d2ee20, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
 --- !u!1001 &7303451136454721482
 PrefabInstance:
   m_ObjectHideFlags: 0
